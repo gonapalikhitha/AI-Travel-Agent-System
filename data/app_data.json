@@ -23,6 +23,12 @@
       "email": "sri@gmail.com",
       "password_hash": "f84b7849320871e6a03ceca7e4659bf32e0813f1a7ca88c6d1174c4090b0fc46:1675d6c55a7f0d49ca38711e7a8eae6e800c7e27b31c68ee7433269ef2160270",
       "created_at": "2026-03-05T18:06:32.440241+00:00"
+    },
+    {
+      "user_id": "6ffaa437-8a33-421b-9685-f796c835f0b3",
+      "email": "likhithagonapa19@gmail.com",
+      "password_hash": "ddd3a3b5d82905c9c83dde0fd2467651dd1cf6785bf5674a87da9bbe4ce94229:13dfb2812c8dc1cbd36af6567c90f29a7679ae4adac48e78ff66c91a7ecfe54d",
+      "created_at": "2026-12-15T15:32:49.468018+00:00"
     }
   ],
   "bookings": [

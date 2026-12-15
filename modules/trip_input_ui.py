@@ -39,8 +39,24 @@ def _reset_booking_flow() -> None:
 
 
 def render_trip_input_page() -> None:
-    st.header("✈️ Trip Creation")
-    st.caption("Set up your travel details. The AI will use these to craft your perfect itinerary.")
+
+    st.markdown(
+        """
+        <div style='
+            padding:40px;
+            border-radius:24px;
+            background:linear-gradient(135deg,#4F46E5,#7C3AED,#2563EB);
+            color:white;
+            margin-bottom:20px;
+            text-align:center;
+        '>
+            <h1>🌍 AI Travel Planner</h1>
+            <p>Plan smarter. Travel better. Discover amazing destinations powered by AI.</p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
     st.divider()
 
     # ── Popular destinations ──
