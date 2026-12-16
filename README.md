@@ -3,11 +3,20 @@ An AI-powered travel planning and booking platform built using Python, Streamlit
 
 The application helps users discover destinations, generate personalized travel itineraries, compare transport and hotel options, manage bookings, and interact with an intelligent travel assistant.
 
+
 ✨ Features
 🔐 Authentication System
 User Registration & Login
 Secure Session Management
 Persistent User Storage
+
+✨ Features
+🔐 Authentication System
+User Registration & Login
+Secure Session Management
+Persistent User Storage
+
+
 🎯 Smart Destination Finder
 Recommends destinations based on:
 Budget
@@ -15,31 +24,50 @@ Travel Duration
 Travel Interest
 Travel Month
 Generates Trip Score and Travel Match Analysis
+
+
+
 🗺️ AI Travel Planning
 Personalized Travel Itinerary Generation
 Day-wise Travel Recommendations
 AI-powered Travel Suggestions
+
+
+
 🚆 Transportation Module
 Flight Recommendations
 Train Suggestions
 Bus Travel Options
 Local Transport Recommendations
+
+
+
+
 🏨 Hotel Recommendation System
 Hotel Selection
 Ratings & Amenities Display
 Budget Friendly Suggestions
+
+
+
+
 💳 Booking & Payment
 Booking Summary
 Payment Simulation
 Booking Confirmation
+
+
+
 📊 Dashboard
 Travel Analytics
 Booking Overview
 User Activity Tracking
+
 🤖 AI Travel Assistant
 Context-aware Travel Chatbot
 Travel Guidance
 Destination Information
+
 🚀 Smart Destination Finder
 One of the key features of this project is the Smart Destination Finder.
 
@@ -65,6 +93,7 @@ OpenAI API	AI Features
 Pandas	Data Processing
 JSON	Data Storage
 HTML/CSS	UI Customization
+
 📁 Project Structure
 AI-Travel-Agent-System
 │
@@ -75,9 +104,9 @@ AI-Travel-Agent-System
 ├── utils/
 ├── requirements.txt
 └── README.md
+
 ⚙️ Installation
 Clone the repository:
-
 git clone https://github.com/your-username/AI-Travel-Agent-System.git
 
 cd AI-Travel-Agent-System
