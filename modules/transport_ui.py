@@ -1,4 +1,3 @@
-
 from __future__ import annotations
 
 import pandas as pd
@@ -67,7 +66,8 @@ def render_transport_page() -> None:
             )
 
             filtered = [
-                item for item in options
+                item
+                for item in options
                 if item["type"] in selected_types
             ]
 
@@ -85,40 +85,34 @@ def render_transport_page() -> None:
                         "Bus": "🚌",
                     }.get(item["type"], "🚗")
 
-                    st.markdown(
-                        f"""
-                        <div style="
-                            background: rgba(255,255,255,0.04);
-                            border: 1px solid rgba(255,255,255,0.08);
-                            border-radius: 18px;
-                            padding: 20px;
-                            margin-bottom: 15px;
-                        ">
+                    with st.container(border=True):
+                        st.subheader(f"{icon} {item['provider']}")
 
-                            <h3>{icon} {item['provider']}</h3>
+                        # Change 1: Display transport type
+                        st.caption(f"Type: {item['type']}")
 
-                            <p style="font-size:18px;">
-                                {source} ➝ {destination}
-                            </p>
+                        # Change 2: Updated route
+                        st.write(f"🛫 {source} → 🛬 {destination}")
 
-                            <p>
-                                🕐 {item['departure_time']}
-                                &nbsp;&nbsp; ➝ &nbsp;&nbsp;
-                                {item['arrival_time']}
-                            </p>
+                        c1, c2, c3 = st.columns(3)
 
-                            <p>
-                                ⏱️ Duration: {item['duration']}
-                            </p>
+                        c1.metric(
+                            "Departure",
+                            item["departure_time"],
+                        )
+                        c2.metric(
+                            "Arrival",
+                            item["arrival_time"],
+                        )
+                        c3.metric(
+                            "Duration",
+                            item["duration"],
+                        )
 
-                            <h3 style="color:#6C63FF;">
-                                ${item['total_price']}
-                            </h3>
-
-                        </div>
-                        """,
-                        unsafe_allow_html=True,
-                    )
+                        # Change 3: Price without decimal places
+                        st.markdown(
+                            f"### 💰 ${int(item['total_price'])}"
+                        )
 
                 # ── Price comparison ──
                 st.markdown("**💰 Price Comparison**")
@@ -129,7 +123,8 @@ def render_transport_page() -> None:
                         for item in filtered
                     ],
                     "Total Price (USD)": [
-                        item["total_price"] for item in filtered
+                        item["total_price"]
+                        for item in filtered
                     ],
                 })
 
@@ -168,7 +163,8 @@ def render_transport_page() -> None:
                 ):
                     st.session_state.selected_transport = next(
                         (
-                            item for item in options
+                            item
+                            for item in options
                             if item["id"] == selected_id
                         ),
                         None,
