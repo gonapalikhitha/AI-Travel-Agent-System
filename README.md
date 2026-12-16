@@ -1,26 +1,5 @@
-AI-Travel-Agent-System
-About Project
-AI-Travel-Agent-System is a travel planning and booking application developed using Python, Streamlit, and OpenAI API.
+<img width="422" height="2268" alt="image" src="https://github.com/user-attachments/assets/4a366da9-af2b-4d7e-964d-dff1e5b20306" />
 
-The main objective of this project is to help users plan trips more efficiently by generating travel itineraries, suggesting hotels and transportation options, and providing an AI chatbot for travel-related assistance.
-
-Features
-User Registration and Login
-AI-generated Travel Itineraries
-Hotel Recommendations
-Transportation Suggestions
-Booking and Payment Simulation
-Booking Dashboard
-Travel Chatbot
-JSON-based Data Storage
-Technologies Used
-Python
-Streamlit
-OpenAI API
-Pandas
-JSON
-HTML/CSS
-Folder Structure
 AI-Travel-Agent-System
 │
 ├── app.py
